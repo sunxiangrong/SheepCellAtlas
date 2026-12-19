@@ -12,3 +12,11 @@ supporting_analyses_not_in_requested_figures/
 The Chinese README in each module is the current scope and script map. Missing upstream procedures are labeled as gaps; plotting scripts are not presented as substitutes for statistical analyses. ieQTL refers to genotype-by-inferred-cell-fraction interaction in bulk samples, not direct single-cell eQTL.
 
 This is a code-release candidate, not a complete raw-data-to-result reproduction. It contains no restricted genotypes, expression matrices, single-cell objects, or individual-level metadata. See `PUBLICATION_MANIFEST.tsv` for script status and known limitations, and `docs/release-checklist.md` before publication.
+
+---
+
+## Related Repositories
+
+- **Academic Homepage**: [https://sunxiangrong.github.io](https://sunxiangrong.github.io)
+- **[`BioMultiOmics-Toolkit`](https://github.com/sunxiangrong/BioMultiOmics-Toolkit)** — Unified WGS, RNA-seq/scRNA-seq, Meta-GWAS, and Post-GWAS pipelines & Colab plotting templates.
+- **[`sheep-twas`](https://github.com/sunxiangrong/sheep-twas)** — Multi-tissue transcriptome-wide association study (`S-PrediXcan` / `S-MultiXcan`) workflows for `SheepGTEx`.
