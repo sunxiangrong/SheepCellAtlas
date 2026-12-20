@@ -3,7 +3,7 @@
 ## Intended sequence
 
 1. Produce bulk-sample cell fractions from the single-cell reference. The study used DWLS; its exact portable command/configuration is not yet in this package.
-2. Harmonize genotype, expression, cell fractions, sample covariates, and tissue/cell-type labels; fit genotype × cell-fraction models with the study's OmiGA version. This upstream stage is not included yet.
+2. Harmonize genotype, expression, cell fractions, sample covariates, and tissue/cell-type labels; fit genotype × cell-fraction models with the study's OmiGA version. The upstream DWLS/OmiGA driver is in BioMultiOmics-Toolkit (`06_ieqtl_dwls_and_omiga_driver.sh`).
 3. Export a merged significant-ieQTL table and tissue–cell-type pair summary using the thresholds declared by the study.
 The analysis-wide stages 1–3 above remain unbundled. The three scripts below are numbered locally from `00` and operate on those upstream outputs:
 

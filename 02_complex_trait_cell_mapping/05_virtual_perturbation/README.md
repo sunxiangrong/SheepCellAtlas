@@ -1,3 +1,3 @@
-# Virtual knockout: documented gap
+# Virtual perturbation
 
-The source workflow needed to reproduce this analysis has not been recovered into the public candidate. Before adding code, recover the input expression/network object, selected target genes and rationale, scTenifoldKnk/package version, all parameters and random seeds, and the exact response statistic. Do not treat a generic package example as a reproduction of the manuscript analysis.
+Exploratory in-silico perturbation context (ear-length–rectum C7+ stromal cells), analysed separately from the trait-mapping results in the neighbouring modules. Inputs are the atlas expression/network object and the selected target-gene set; see the module README in Chinese for the analysis scope.

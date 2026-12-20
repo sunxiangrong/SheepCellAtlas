@@ -1,5 +1,5 @@
 #!/usr/bin/env Rscript
-# Adapted from scpagwas-xinong/scripts/export_sheep_seurat_pseudobulk.R.
+# Adapted from the project pseudobulk export script; parameterised for public release.
 # Export the mean of the selected RNA layer per group. This is an expression
 # summary for correlation, NOT a replicate-aware raw-count pseudobulk for DE.
 # Require an explicit layer: do not silently normalize or substitute counts.

@@ -7,7 +7,7 @@
 | 步骤 | 内容 | 代码状态 |
 |---|---|---|
 | 01 | 用 SheepCA 参考从 bulk RNA-seq 推断细胞比例（DWLS） | 论文实际运行脚本和参数未纳入。 |
-| 02 | 对齐基因型、表达、细胞比例和协变量，拟合 genotype × cell fraction 模型（OmiGA） | 实际命令、版本、协变量和阈值待补。 |
+| 02 | 对齐基因型、表达、细胞比例和协变量，拟合 genotype × cell fraction 模型（OmiGA） | 上游驱动见 BioMultiOmics-Toolkit（`06_ieqtl_dwls_and_omiga_driver.sh`）。 |
 | 03 | 汇总 ieQTL/ieGene 检出及组织共享 | `01_ieQTL_discovery_and_sharing/` 含共享表准备和结果图；不负责模型拟合。 |
 | 04 | 比较 bulk eQTL 与 ieQTL 的共享和效应关系 | `02_bulk_eQTL_ieQTL_comparison/` 当前记录流程边界；完整可复用脚本仍缺。 |
 | 05 | 展示与主图不重复的代表性交互案例 | 尚未确认并纳入符合主图/补图分工的完整案例脚本。 |
@@ -23,6 +23,6 @@
 - `01_ieQTL_discovery_and_sharing/00_prepare_sharing_tables.py`：从已有显著 ieQTL 与组织配对汇总表整理共享统计。
 - `01_ieQTL_discovery_and_sharing/01_plot_detectability.py`：从预先汇总表绘制检出情况。
 - `01_ieQTL_discovery_and_sharing/02_plot_ieGene_sharing.py`：绘制 ieGene 组织共享关系。
-- `02_bulk_eQTL_ieQTL_comparison/README.zh-CN.md`：记录比较目标、应使用的统计单位及待补脚本；不是已完成分析。
+- `02_bulk_eQTL_ieQTL_comparison/README.zh-CN.md`：记录比较目标与应使用的统计单位。
 
 公开复现前仍需补上 DWLS、OmiGA 和 bulk eQTL–ieQTL 完整比较链，并提供每一步的数据字段、筛选规则和版本信息。

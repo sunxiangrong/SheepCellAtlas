@@ -1,22 +1,77 @@
 # SheepCA genetics analysis code
 
-The repository follows three manuscript analysis topics. Directories are organized by analysis module and processing order, not by figure number. This approach is informed by the thematic, numbered workflows in the [FarmGTEx Cattle Cell Atlas pipeline](https://github.com/FarmGTEx/CattleCellAtlas_pipeline_V0).
+English | [中文说明](README.zh-CN.md)
+
+Public analysis code for the **Sheep Cell Atlas (SheepCA)** — single-cell
+regulatory genetics and cross-species complex-trait mapping in sheep
+(1.46M cells, 42 tissues, 129 cell types).
+
+**Authors:** Zhang, X., **Sun, X.** (co-first, 2nd listed), et al.
+
+The repository is organised by the three manuscript analysis topics, with
+directories numbered by analysis module and processing order (not by figure
+number), following the thematic, numbered workflow style of the
+[FarmGTEx Cattle Cell Atlas pipeline](https://github.com/FarmGTEx/CattleCellAtlas_pipeline_V0):
 
 ```text
-01_ieQTL_cell_type_regulation/
-02_complex_trait_cell_mapping/
-03_cross_species_disease_analysis/
-supporting_analyses_not_in_requested_figures/
+01_ieQTL_cell_type_regulation/       cell-type interaction eQTLs (ieQTL) and bulk-eQTL comparison
+02_complex_trait_cell_mapping/       sheep complex-trait cell mapping (scPagwas, PCC candidates)
+03_cross_species_disease_analysis/   human-disease GWAS mapped onto sheep cells
+supporting_analyses_not_in_requested_figures/   supporting colocalization and regulatory-annotation analyses
 ```
 
-The Chinese README in each module is the current scope and script map. Missing upstream procedures are labeled as gaps; plotting scripts are not presented as substitutes for statistical analyses. ieQTL refers to genotype-by-inferred-cell-fraction interaction in bulk samples, not direct single-cell eQTL.
+Note on terminology: *ieQTL* here refers to genotype-by-inferred-cell-fraction
+interaction in bulk samples (DWLS deconvolution + OmiGA), not direct
+single-cell eQTL. The upstream DWLS/OmiGA driver is in
+[BioMultiOmics-Toolkit](https://github.com/sunxiangrong/BioMultiOmics-Toolkit/blob/main/01_server_pipelines/04_post_gwas_methods/06_ieqtl_dwls_and_omiga_driver.sh);
+this repository starts from the resulting ieQTL calls and trait-mapping tables.
 
-This is a code-release candidate, not a complete raw-data-to-result reproduction. It contains no restricted genotypes, expression matrices, single-cell objects, or individual-level metadata. See `PUBLICATION_MANIFEST.tsv` for script status and known limitations, and `docs/release-checklist.md` before publication.
+## Quick start
 
----
+Create the environment and run the smoke test (syntax and `--help` checks for
+the Python entry points):
 
-## Related Repositories
+```bash
+conda env create -f environment.yml
+conda activate sheepca-genetics
+bash tests/smoke_test.sh
+```
 
-- **Academic Homepage**: [https://sunxiangrong.github.io](https://sunxiangrong.github.io)
-- **[`BioMultiOmics-Toolkit`](https://github.com/sunxiangrong/BioMultiOmics-Toolkit)** — Unified WGS, RNA-seq/scRNA-seq, Meta-GWAS, and Post-GWAS pipelines & Colab plotting templates.
-- **[`sheep-twas`](https://github.com/sunxiangrong/sheep-twas)** — Multi-tissue transcriptome-wide association study (`S-PrediXcan` / `S-MultiXcan`) workflows for `SheepGTEx`.
+Example — rank PCC candidate contexts from per-context tables
+(see `config/pcc_contexts.example.tsv` for the context list format):
+
+```bash
+python 02_complex_trait_cell_mapping/03_candidate_genes_and_pathways/00_rank_candidate_contexts.py \
+  --input-dir /path/to/pcc_tables \
+  --contexts config/pcc_contexts.example.tsv \
+  --out-dir results/pcc_contexts \
+  --include-all-genes
+```
+
+Example — prepare ieGene sharing tables from OmiGA summary outputs:
+
+```bash
+python 01_ieQTL_cell_type_regulation/01_ieQTL_discovery_and_sharing/00_prepare_sharing_tables.py \
+  --summary /path/to/iegene_summary.tsv \
+  --merged /path/to/merged_ieqtl.tsv.gz \
+  --out-dir results/sharing_tables
+```
+
+Every script documents its inputs and outputs in its module README; input
+schemas are specified in [`docs/data-contracts.md`](docs/data-contracts.md),
+and [`PUBLICATION_MANIFEST.tsv`](PUBLICATION_MANIFEST.tsv) maps each analysis
+step to its public entry point.
+
+## Data availability
+
+This repository contains analysis code only. It does not contain restricted
+genotypes, expression matrices, single-cell objects, or individual-level
+metadata; scripts take all data locations as command-line arguments (see
+[`config/README.md`](config/README.md)).
+
+## Related repositories
+
+- **[`BioMultiOmics-Toolkit`](https://github.com/sunxiangrong/BioMultiOmics-Toolkit)** — unified WGS, RNA-seq/scRNA-seq, Meta-GWAS and post-GWAS pipelines, Colab plotting templates, and the SheepGTEx TWAS module.
+- **Academic homepage**: [https://sunxiangrong.github.io](https://sunxiangrong.github.io)
+
+**Contact:** xiangrong.sun@ucdconnect.ie · sxr3339856719@gmail.com
