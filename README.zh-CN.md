@@ -5,7 +5,9 @@
 **绵羊单细胞图谱（SheepCA）**的公开分析代码：绵羊单细胞调控遗传学与跨物种
 复杂性状定位（146.6 万细胞、42 种组织、129 种细胞类型）。
 
-**作者：** X. Zhang\*, **X. Sun\***, et al.（\* 共同第一作者）
+**作者：** X. Zhang\*, **X. Sun\***（第二共同第一作者）, et al.
+
+*\* 共同第一作者 · † 共同通讯作者（标注处）。*
 
 代码按论文中的三个分析问题组织，目录编号表示分析模块和步骤顺序，不按图号
 建文件夹；组织方式参考
@@ -70,4 +72,6 @@ python 01_ieQTL_cell_type_regulation/01_ieQTL_discovery_and_sharing/00_prepare_s
 - **[`BioMultiOmics-Toolkit`](https://github.com/sunxiangrong/BioMultiOmics-Toolkit)** — WGS、RNA-seq/scRNA-seq、Meta-GWAS 与 post-GWAS 统一流水线、Colab 作图模板及 SheepGTEx TWAS 模块。
 - **学术主页**：[https://sunxiangrong.github.io](https://sunxiangrong.github.io)
 
-**联系方式：** xiangrong.sun@ucdconnect.ie · sxr3339856719@gmail.com
+**联系方式：** [xiangrong.sun@ucdconnect.ie](mailto:xiangrong.sun@ucdconnect.ie) · **GitHub：** [github.com/sunxiangrong](https://github.com/sunxiangrong)
+
+— Xiangrong
