@@ -1,0 +1,20 @@
+bulk_tissue	sc_reference	reason
+Abomasum	Abomasum	same tissue name
+Adipose	Subcutaneousadipose	old sheep atlas workflow and IAS reference used subcutaneous adipose for generic adipose
+Blood	PBMC	old sheep atlas workflow and IAS reference used PBMC for blood
+Brain	Brain_merged	brain was merged in the old sheep atlas DWLS workflow
+Colon	Colon	same tissue name
+Heart	Heart	same tissue name
+Large_intestine	Large_intestine_merged	old sheep atlas workflow used merged large intestine reference
+Liver	Liver	same tissue name
+Longissimus_muscle	Longissimusmuscle	name normalization only
+Lung	Lung	same tissue name
+Lymph_node	Lymphnode	name normalization only
+Muscle	Longissimusmuscle	old sheep atlas workflow reused longissimus muscle for generic muscle
+Perirenal_adipose	Subcutaneousadipose	old sheep atlas workflow reused adipose reference
+Pituitary	Pituitary	same tissue name
+Rumen	Rumen	same tissue name
+Skin	Skin	same tissue name if no separate soft horn reference is used
+Small_intestine	Small_intestine_merged	old sheep atlas workflow used merged small intestine reference
+Subcutaneous_adipose	Subcutaneousadipose	name normalization only
+Tail_adipose	Subcutaneousadipose	old sheep atlas workflow reused adipose reference

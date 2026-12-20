@@ -18,11 +18,12 @@ number), following the thematic, numbered workflow style of the
 02_complex_trait_cell_mapping/       sheep complex-trait cell mapping (scPagwas, PCC candidates)
 03_cross_species_disease_analysis/   human-disease GWAS mapped onto sheep cells
 supporting_analyses_not_in_requested_figures/   supporting colocalization and regulatory-annotation analyses
+cell_qtl/                       upstream DWLS deconvolution + OmiGA ieQTL workflow (see cell_qtl/SOURCE_README.md)
 ```
 
 Note on terminology: *ieQTL* here refers to genotype-by-inferred-cell-fraction
 interaction in bulk samples (DWLS deconvolution + OmiGA), not direct
-single-cell eQTL. The upstream DWLS/OmiGA driver is in
+single-cell eQTL. The upstream DWLS/OmiGA workflow is in [`cell_qtl/`](cell_qtl/SOURCE_README.md) in this repository, with a maintained driver also in
 [BioMultiOmics-Toolkit](https://github.com/sunxiangrong/BioMultiOmics-Toolkit/blob/main/01_server_pipelines/04_post_gwas_methods/06_ieqtl_dwls_and_omiga_driver.sh);
 this repository starts from the resulting ieQTL calls and trait-mapping tables.
 

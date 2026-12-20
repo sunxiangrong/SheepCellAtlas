@@ -17,11 +17,11 @@
 02_complex_trait_cell_mapping/       绵羊复杂性状细胞定位（scPagwas、PCC 候选）
 03_cross_species_disease_analysis/   人类疾病 GWAS 到绵羊细胞的跨物种分析
 supporting_analyses_not_in_requested_figures/   共定位与调控注释等支撑分析
+cell_qtl/                       上游 DWLS 去卷积 + OmiGA ieQTL 流程（见 cell_qtl/SOURCE_README.md）
 ```
 
 术语说明：这里的 *ieQTL* 指 bulk 样本中基因型 × 推断细胞比例的交互效应
-（DWLS 去卷积 + OmiGA），不是 direct single-cell eQTL。上游 DWLS/OmiGA
-驱动脚本见
+（DWLS 去卷积 + OmiGA），不是 direct single-cell eQTL。上游 DWLS/OmiGA 流程见本仓 [`cell_qtl/`](cell_qtl/SOURCE_README.md)，维护版驱动脚本另见
 [BioMultiOmics-Toolkit](https://github.com/sunxiangrong/BioMultiOmics-Toolkit/blob/main/01_server_pipelines/04_post_gwas_methods/06_ieqtl_dwls_and_omiga_driver.sh)；
 本仓库从 ieQTL 结果与性状定位表开始。
 

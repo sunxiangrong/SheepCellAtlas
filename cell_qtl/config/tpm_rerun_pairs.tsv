@@ -1,0 +1,53 @@
+pair	bulk_tissue	sc_reference	mem_gb	reason
+Abomasum_Abomasum	Abomasum	Abomasum	120	same tissue
+Adenohypophysis_Pituitary	Adenohypophysis	Pituitary	120	pituitary reuse
+Adipose_Subcutaneousadipose	Adipose	Subcutaneousadipose	120	adipose reuse
+Artery_Heart	Artery	Heart	120	heart reuse
+Blood_PBMC	Blood	PBMC	220	blood uses pbmc
+Brain_Brain_merged	Brain	Brain_merged	420	merged brain reference
+Caul_adipose_Subcutaneousadipose	Caul_adipose	Subcutaneousadipose	120	adipose reuse
+Cecum_Cecum	Cecum	Cecum	120	same tissue
+Cerebellum_Cerebellum	Cerebellum	Cerebellum	140	same tissue
+Cerebral_cortex_Cerebralcortex	Cerebral_cortex	Cerebralcortex	160	name normalization
+Cerebrum_Brainstriatum	Cerebrum	Brainstriatum	180	legacy mapping
+Cervix_Uterus	Cervix	Uterus	220	uterus reuse
+Colon_Colon	Colon	Colon	140	same tissue
+Duodenum_Duodenum	Duodenum	Duodenum	160	same tissue
+Embryo_Conceptus	Embryo	Conceptus	240	conceptus reuse
+Granulosa_cell_Ovary	Granulosa_cell	Ovary	220	ovary reuse
+Heart_Heart	Heart	Heart	180	same tissue
+Hippocampus_Hippocampus	Hippocampus	Hippocampus	160	same tissue
+Hypothalamus_Hypothalamus	Hypothalamus	Hypothalamus	160	same tissue
+Ileum_Ileum	Ileum	Ileum	180	same tissue
+Intermuscular_adipose_Subcutaneousadipose	Intermuscular_adipose	Subcutaneousadipose	120	adipose reuse
+Jejunum_Jejunum	Jejunum	Jejunum	180	same tissue
+Kidney_Kidney	Kidney	Kidney	180	same tissue
+Large_intestine_Large_intestine_merged	Large_intestine	Large_intestine_merged	260	merged large intestine reference
+Liver_Liver	Liver	Liver	180	same tissue
+Longissimus_muscle_Longissimusmuscle	Longissimus_muscle	Longissimusmuscle	180	name normalization
+Lung_Lung	Lung	Lung	260	same tissue high memory
+Lymph_node_Lymphnode	Lymph_node	Lymphnode	180	name normalization
+Mammary_gland_Mammarygland	Mammary_gland	Mammarygland	160	name normalization
+Muscle_Longissimusmuscle	Muscle	Longissimusmuscle	180	muscle reuse
+Omasum_Omasum	Omasum	Omasum	140	same tissue
+Ovarian_follicle_Ovary	Ovarian_follicle	Ovary	220	ovary reuse
+Ovary_Ovary	Ovary	Ovary	240	same tissue high memory
+Oviduct_Oviduct	Oviduct	Oviduct	160	same tissue
+PBMC_PBMC	PBMC	PBMC	260	same tissue high memory
+Perirenal_adipose_Subcutaneousadipose	Perirenal_adipose	Subcutaneousadipose	120	adipose reuse
+Pineal_Pinealgland	Pineal	Pinealgland	140	name normalization
+Pituitary_Pituitary	Pituitary	Pituitary	140	same tissue
+Rectum_Rectum	Rectum	Rectum	140	same tissue
+Reticulum_Reticulum	Reticulum	Reticulum	140	same tissue
+Rumen_Rumen	Rumen	Rumen	320	same tissue very high memory
+Skin_Skin	Skin	Skin	160	same tissue
+Skin_Softhorn	Skin	Softhorn	160	soft horn alternative
+Small_intestine_Small_intestine_merged	Small_intestine	Small_intestine_merged	280	merged small intestine reference
+Spleen_Spleen	Spleen	Spleen	180	same tissue
+Subcutaneous_adipose_Subcutaneousadipose	Subcutaneous_adipose	Subcutaneousadipose	120	name normalization
+Tail_adipose_Subcutaneousadipose	Tail_adipose	Subcutaneousadipose	120	adipose reuse
+Testis_Testis	Testis	Testis	320	same tissue very high memory
+Thymus_Thymus	Thymus	Thymus	180	same tissue
+Thyroid_Thyroid	Thyroid	Thyroid	180	same tissue
+Trachea_Lung	Trachea	Lung	260	lung reuse
+Uterus_Uterus	Uterus	Uterus	240	same tissue high memory
