@@ -6,7 +6,9 @@ Public analysis code for the **Sheep Cell Atlas (SheepCA)** — single-cell
 regulatory genetics and cross-species complex-trait mapping in sheep
 (1.46M cells, 42 tissues, 129 cell types).
 
-**Authors:** X. Zhang\*, **X. Sun\***, et al. (*\* equal contribution*)
+**Authors:** X. Zhang\*, **X. Sun\*** (second co-first author), et al.
+
+*\* Equal contribution (co-first authors) · † Corresponding author (co-corresponding author where marked).*
 
 The repository is organised by the three manuscript analysis topics, with
 directories numbered by analysis module and processing order (not by figure
@@ -75,4 +77,6 @@ metadata; scripts take all data locations as command-line arguments (see
 - **[`BioMultiOmics-Toolkit`](https://github.com/sunxiangrong/BioMultiOmics-Toolkit)** — unified WGS, RNA-seq/scRNA-seq, Meta-GWAS and post-GWAS pipelines, Colab plotting templates, and the SheepGTEx TWAS module.
 - **Academic homepage**: [https://sunxiangrong.github.io](https://sunxiangrong.github.io)
 
-**Contact:** xiangrong.sun@ucdconnect.ie · sxr3339856719@gmail.com
+**Contact:** [xiangrong.sun@ucdconnect.ie](mailto:xiangrong.sun@ucdconnect.ie) · **GitHub:** [github.com/sunxiangrong](https://github.com/sunxiangrong)
+
+— Xiangrong
