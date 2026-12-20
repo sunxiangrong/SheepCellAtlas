@@ -6,7 +6,7 @@ Public analysis code for the **Sheep Cell Atlas (SheepCA)** — single-cell
 regulatory genetics and cross-species complex-trait mapping in sheep
 (1.46M cells, 42 tissues, 129 cell types).
 
-**Authors:** Zhang, X., **Sun, X.** (co-first, 2nd listed), et al.
+**Authors:** X. Zhang\*, **X. Sun\***, et al. (*\* equal contribution*)
 
 The repository is organised by the three manuscript analysis topics, with
 directories numbered by analysis module and processing order (not by figure
