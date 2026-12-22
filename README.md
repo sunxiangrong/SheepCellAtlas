@@ -8,7 +8,7 @@ regulatory genetics and cross-species complex-trait mapping in sheep
 
 **Authors:** X. Zhang\*, **X. Sun\*** (second co-first author), et al.
 
-*\* Equal contribution (co-first authors) · † Corresponding author (co-corresponding author where marked).*
+*\* Equal contribution (co-first authors).*
 
 The repository is organised by the three manuscript analysis topics, with
 directories numbered by analysis module and processing order (not by figure
